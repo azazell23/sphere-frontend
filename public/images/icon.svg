@@ -1,0 +1,14 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="36" height="36" rx="18" fill="url(#paint0_linear_2_11)"/>
+<circle cx="18" cy="18" r="10.41" stroke-width="1.5" stroke="white"/>
+<circle cx="18" cy="6.84" r="3.96" fill="white"/>
+<circle cx="27.6648" cy="23.58" r="3.96" fill="white"/>
+<circle cx="8.33515" cy="23.58" r="3.96" fill="white"/>
+<circle cx="18" cy="18" r="2.772" fill="white"/>
+<defs>
+<linearGradient id="paint0_linear_2_11" x1="0" y1="0" x2="25.7143" y2="25.7143" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2563EB"/>
+<stop offset="1" stop-color="#38BDF8"/>
+</linearGradient>
+</defs>
+</svg>
